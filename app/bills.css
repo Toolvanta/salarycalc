@@ -1,0 +1,228 @@
+/* Layout-agnostic styling using --tk-* tokens + isolated paper preview variables */
+
+.mb-stack {
+  display: grid;
+  gap: 18px;
+}
+
+.mb-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--tk-border);
+}
+
+.mb-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+
+.mb-line {
+  border: 1px solid var(--tk-border);
+  border-radius: var(--tk-radius-sm);
+  padding: 12px;
+  margin-bottom: 10px;
+  background: var(--tk-surface-2);
+}
+
+.mb-banner-warn {
+  padding: 10px 14px;
+  border: 1px solid var(--tk-brand);
+  border-left: 4px solid var(--tk-brand);
+  border-radius: var(--tk-radius-sm);
+  background: var(--tk-brand-soft);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.mb-banner-ok {
+  padding: 10px 14px;
+  border: 1px solid var(--tk-success);
+  border-left: 4px solid var(--tk-success);
+  border-radius: var(--tk-radius-sm);
+  background: var(--tk-surface-2);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.mb-drawer {
+  border: 1px solid var(--tk-border);
+  border-radius: var(--tk-radius-sm);
+  padding: 16px;
+  background: var(--tk-surface-2);
+  display: grid;
+  gap: 14px;
+}
+
+.ib-doc {
+  --ib-paper: Canvas;
+  --ib-ink: CanvasText;
+  --ib-rule: color-mix(in srgb, CanvasText 20%, transparent);
+  --ib-muted: color-mix(in srgb, CanvasText 68%, transparent);
+  --ib-tint: color-mix(in srgb, CanvasText 5%, transparent);
+  color-scheme: light;
+  background: var(--ib-paper);
+  color: var(--ib-ink);
+  border: 1px solid var(--ib-rule);
+  border-radius: 8px;
+  padding: 28px;
+  font-size: 14px;
+  line-height: 1.45;
+}
+
+.ib-doc.is-modern {
+  border-top: 6px solid var(--tk-brand);
+}
+
+.ib-doc.is-compact {
+  padding: 18px;
+  font-size: 13px;
+}
+
+.ib-doc.is-thermal {
+  max-width: 320px;
+  margin-inline: auto;
+  padding: 14px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 12px;
+}
+
+.ib-doc.is-a5 {
+  max-width: 560px;
+  margin-inline: auto;
+  padding: 22px;
+}
+
+.ib-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.ib-head h2 {
+  margin: 0;
+  font-size: 24px;
+}
+
+.ib-logo {
+  max-width: 140px;
+  max-height: 54px;
+  object-fit: contain;
+  margin-bottom: 6px;
+}
+
+.ib-parties {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 18px;
+  margin-bottom: 20px;
+}
+
+.ib-party {
+  white-space: pre-wrap;
+}
+
+.ib-doc table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 16px;
+}
+
+.ib-doc th,
+.ib-doc td {
+  border-bottom: 1px solid var(--ib-rule);
+  padding: 6px 4px;
+  text-align: right;
+  word-break: break-word;
+}
+
+.ib-doc th:first-child,
+.ib-doc td:first-child {
+  text-align: left;
+}
+
+.ib-doc.is-modern thead tr {
+  background: var(--ib-tint);
+}
+
+.ib-bottom {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+.ib-sum {
+  margin-left: auto;
+  min-width: 240px;
+  max-width: 320px;
+}
+
+.ib-sum div {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 2px 0;
+}
+
+.ib-sum .ib-grand {
+  font-weight: 700;
+  font-size: 16px;
+  border-top: 2px solid var(--ib-ink);
+  margin-top: 4px;
+  padding-top: 6px;
+}
+
+.ib-words {
+  margin-top: 12px;
+  padding: 8px 10px;
+  background: var(--ib-tint);
+  border-radius: 4px;
+  font-size: 13px;
+}
+
+.ib-notes {
+  white-space: pre-wrap;
+  margin-top: 16px;
+  color: var(--ib-muted);
+  font-size: 13px;
+}
+
+.ib-sign {
+  margin-top: 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+@media print {
+  @page {
+    margin: 12mm;
+  }
+  body *:not(:has(.ib-doc)):not(.ib-doc):not(.ib-doc *) {
+    display: none !important;
+  }
+  .ib-doc {
+    width: 100% !important;
+    max-width: none !important;
+    margin: 0 !important;
+    border: 0 !important;
+    padding: 0 !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+  }
+  .ib-doc.is-thermal {
+    max-width: 80mm !important;
+  }
+}

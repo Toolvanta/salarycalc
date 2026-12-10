@@ -1,0 +1,76 @@
+/* Layout-agnostic styles for Salary & Freelance using only --tk-* CSS tokens */
+
+.sl-stack {
+  display: grid;
+  gap: 18px;
+}
+
+.sl-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--tk-border);
+}
+
+.sl-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+
+.sl-fieldset {
+  margin: 0;
+  padding: 16px;
+  border: 1px solid var(--tk-border);
+  border-radius: var(--tk-radius-sm);
+  background: var(--tk-surface-2);
+}
+
+.sl-fieldset > legend {
+  padding: 0 8px;
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--tk-muted);
+}
+
+.sl-note-banner {
+  padding: 10px 14px;
+  border: 1px solid var(--tk-brand);
+  border-left: 4px solid var(--tk-brand);
+  border-radius: var(--tk-radius-sm);
+  background: var(--tk-brand-soft);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.sl-bars {
+  display: grid;
+  gap: 8px;
+}
+
+.sl-bar-track {
+  height: 12px;
+  border-radius: 999px;
+  background: var(--tk-surface-2);
+  border: 1px solid var(--tk-border);
+  overflow: hidden;
+  display: flex;
+}
+
+.sl-bar-seg-a {
+  background: var(--tk-brand);
+}
+
+.sl-bar-seg-b {
+  background: var(--tk-success);
+}
+
+.sl-bar-seg-c {
+  background: var(--tk-muted);
+}
