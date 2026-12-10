@@ -6,7 +6,7 @@ export const site: SiteConfig = {
   name: "Salary, HR and Work Tools",
   tagline: "Free Salary, HR and Work Tools tools that run in your browser",
   description: "Salary, HR and Work Tools for employees, HR staff and freelancers: Provident fund calculator, Gratuity calculator, Salary slip generator, Overtime pay calculator, Leave encashment calculator, Overseas salary converter, Gulf cost of living comparison, Salary negotiation calculator, Notice period end date calculator, Salary hike percentage calculator, Meeting cost calculator, Work hours timesheet, Invoice due date calculator, Gantt chart maker (simple), Income tax on salary calculator, UAE end-of-service calculator, Working days calculator (Pakistan), Upwork/Fiverr fee calculator. Free tools that run in your browser — your files never leave your device.",
-  url: "https://salarycalc.netlify.app",
+  url: "https://toolvanta-salarycalc.netlify.app",
   theme: { accent: "#7beac0" },
   tools: [
     { slug: "", name: "Provident fund calculator", description: "Provident fund calculator — Balance at retirement. Free, private and works in your browser; nothing is uploaded." },

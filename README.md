@@ -1,4 +1,4 @@
-# Salary, HR and Work Tools (salarycalc.netlify.app)
+# Salary, HR and Work Tools (toolvanta-salarycalc.netlify.app)
 
 Salary, HR and Work Tools is a free site of pay and work calculators for Pakistani employees, HR and payroll staff, overseas workers in the Gulf and freelancers: gratuity, payslips, overtime, increments, income tax, provident fund and working days. Every calculation runs in the browser, so salaries and employee lists never leave the device. This README is the build prompt: an AI agent given only this file should be able to finish the site to a high standard.
 
@@ -7,9 +7,9 @@ Salary, HR and Work Tools is a free site of pay and work calculators for Pakista
 | Item | Detail |
 |---|---|
 | Folder | `.` (repo root) |
-| Live URL | https://salarycalc.netlify.app |
+| Live URL | https://toolvanta-salarycalc.netlify.app |
 | Category | D. Money & Business |
-| Sister projects | Money Planner (`apps/moneycalc`, moneycalc.netlify.app), Shop Calculators (`apps/shopcalc`, shopcalc.netlify.app) |
+| Sister projects | Money Planner (`apps/moneycalc`, toolvanta-moneycalc.netlify.app), Shop Calculators (`apps/shopcalc`, toolvanta-shopcalc.netlify.app) |
 | Local dev port | 4186 (`npm run dev`, http://localhost:4186) |
 | Tools ready | 4 of 18 finished, 14 coming soon |
 | Audience 1: salaried employees | Office and factory staff in Karachi, Lahore, Islamabad and Sialkot who want to check their payslip, take-home after tax, a raise percentage or what they are owed on leaving. |
@@ -20,7 +20,7 @@ Salary, HR and Work Tools is a free site of pay and work calculators for Pakista
 
 ## 2. Prompt for the AI agent
 
-You are building Salary, HR and Work Tools, a free browser-only website at salarycalc.netlify.app, part of a monorepo of Next.js static-export sites on Netlify. The folder is `.` (repo root); shared packages are `@tools/ui`, `@tools/seo` and `@tools/core`.
+You are building Salary, HR and Work Tools, a free browser-only website at toolvanta-salarycalc.netlify.app, part of a monorepo of Next.js static-export sites on Netlify. The folder is `.` (repo root); shared packages are `@tools/ui`, `@tools/seo` and `@tools/core`.
 
 **Product goal.** Answer every money question about a job: what is my take-home after income tax, what gratuity or end-of-service benefit am I owed, what will my payslip show, is my overtime paid correctly, what is my raise worth after inflation, when is my last working day, and what does a freelancer actually receive. Results must be explained step by step, printable for a meeting with HR, and correct for Pakistan first, then the UAE and Saudi Arabia.
 
@@ -782,4 +782,4 @@ Character counts include spaces.
 - [ ] Lighthouse 95 or more in all categories on home and three tool pages, mobile.
 - [ ] Legal pages (privacy, cookies, terms, disclaimer covering tax and labour law), about, contact, sponsors and the sponsor list on every tool page.
 - [ ] Two blog posts published with verified facts.
-- [ ] Deployed to https://salarycalc.netlify.app with Search Console and Bing verified.
+- [ ] Deployed to https://toolvanta-salarycalc.netlify.app with Search Console and Bing verified.
